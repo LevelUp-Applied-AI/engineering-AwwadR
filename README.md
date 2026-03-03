@@ -28,3 +28,24 @@ source .venv/bin/activate   # Mac/Linux
 # or: source .venv/Scripts/activate  (Windows Git Bash)
 pip install -r requirements-prework.txt
 ```
+
+---
+
+## How to run
+
+1. Clone the repository:
+   `git clone <repo-url>`
+   `cd <repo-name>`
+
+2. Activate the virtual environment:
+   - Windows: `source .venv/Scripts/activate`
+   - Mac/Linux: `source .venv/bin/activate`
+
+3. Install dependencies:
+   `pip install -r requirements.txt`
+
+4. Run the tests:
+   `pytest tests/ -v`
+
+5. Confirm success:
+   All tests should pass and display a successful test summary in the terminal.
